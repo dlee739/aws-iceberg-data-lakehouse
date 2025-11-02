@@ -1,6 +1,6 @@
 # AWS Iceberg Data Lakehouse (Glue + Athena)
 
-Build a simple, production‑style lakehouse on AWS using Apache Iceberg for table format, AWS Glue for ingestion and batch transforms, and Athena for interactive queries. Data lands in S3 from two sources (RDS MySQL and JSON files), is transformed into curated datasets, and persisted as Iceberg tables for analytics.
+A simple lakehouse on AWS using Apache Iceberg for table format, AWS Glue for ingestion and batch transforms, and Athena for interactive queries. Data lands in S3 from two sources (RDS MySQL and JSON files), is transformed into curated datasets, and persisted as Iceberg tables for analytics.
 
 ![Architecture](images/Datalakehouse.png)
 
